@@ -1,0 +1,31 @@
+{
+  "pack": "dachuang",
+  "title": "演示制度包 dachuang",
+  "version": "demo-1",
+  "documents": [
+    {
+      "doc_key": "dachuang_plan",
+      "source": "data/docs/dachuang_plan.md",
+      "title": "示例创新项目申报与结题",
+      "doc_no": "DEMO-DACHUANG_PLAN",
+      "issuer": "示例高校",
+      "effective_date": "2026-01-01",
+      "role": "policy",
+      "version_label": "demo-1",
+      "notes": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+      "required": true
+    },
+    {
+      "doc_key": "dachuang_base",
+      "source": "data/docs/dachuang_base.md",
+      "title": "示例项目实践空间使用规则",
+      "doc_no": "DEMO-DACHUANG_BASE",
+      "issuer": "示例高校",
+      "effective_date": "2026-01-01",
+      "role": "policy",
+      "version_label": "demo-1",
+      "notes": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+      "required": true
+    }
+  ]
+}

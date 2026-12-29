@@ -1,0 +1,48 @@
+{
+  "note": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+  "source": "原创合成课程方案",
+  "courses": [
+    {
+      "code": "DEMO101",
+      "name": "演示写作",
+      "credits": 4,
+      "module": "general_required",
+      "semester": 1
+    },
+    {
+      "code": "DEMO102",
+      "name": "数据入门",
+      "credits": 4,
+      "module": "discipline_base",
+      "semester": 1
+    },
+    {
+      "code": "DEMO201",
+      "name": "示例统计学",
+      "credits": 4,
+      "module": "discipline_base",
+      "semester": 2
+    },
+    {
+      "code": "DEMO202",
+      "name": "数据实践",
+      "credits": 4,
+      "module": "practice",
+      "semester": 2
+    },
+    {
+      "code": "DEMO301",
+      "name": "流程建模",
+      "credits": 3,
+      "module": "major_required",
+      "semester": 3
+    },
+    {
+      "code": "DEMO401",
+      "name": "演示毕业项目",
+      "credits": 3,
+      "module": "major_required",
+      "semester": 4
+    }
+  ]
+}

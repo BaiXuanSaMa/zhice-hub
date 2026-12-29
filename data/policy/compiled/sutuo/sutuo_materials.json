@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "pack": "sutuo",
+    "title": "示例活动材料核对清单",
+    "doc_no": "DEMO-SUTUO_MATERIALS",
+    "issuer": "示例高校",
+    "effective_date": "2026-01-01",
+    "source_filename": "sutuo_materials.md",
+    "source_hash": "9054b41193659d27fc95e446b9594373513e3137d2b5b073f3c3fd39cfb2f5b1",
+    "parser_version": "policy-compiler-2026.1",
+    "doc_key": "sutuo_materials",
+    "role": "materials",
+    "version_label": "demo-1",
+    "notes": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+    "document_id": null
+  },
+  "clauses": [
+    {
+      "clause_key": "sutuo:DEMO-SUTUO_MATERIALS:h1",
+      "article_no": "",
+      "heading_path": "示例活动材料核对清单",
+      "text": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "note",
+      "order_index": 1,
+      "parent_id": null,
+      "tokens": "原 创 合 成 演 示 配 置 原创 创合 合成 成演 演示 示配 配置 仅 用 于 本 地 测 试 仅用 用于 于本 本地 地测 测试 不 代 表 任 何 学 校 不代 代表 表任 任何 何学 学校"
+    },
+    {
+      "clause_key": "sutuo:DEMO-SUTUO_MATERIALS:h2",
+      "article_no": "",
+      "heading_path": "示例活动材料核对清单 › 规则说明",
+      "text": "第一条 审核人核对活动名称、日期和参与角色，并记录材料是否齐备。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "paragraph",
+      "order_index": 2,
+      "parent_id": null,
+      "tokens": "第 一 条 第一 一条 审 核 人 核 对 活 动 名 称 审核 核人 人核 核对 对活 活动 动名 名称 日 期 和 参 与 角 色 日期 期和 和参 参与 与角 角色 并 记 录 材 料 是 否 齐 备 并记 记录 录材 材料 料是 是否 否齐 齐备"
+    },
+    {
+      "clause_key": "sutuo:DEMO-SUTUO_MATERIALS:h3",
+      "article_no": "",
+      "heading_path": "示例活动材料核对清单 › 规则说明",
+      "text": "第二条 材料缺项可退回补正，补齐后按原活动编号重新提交。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "paragraph",
+      "order_index": 3,
+      "parent_id": null,
+      "tokens": "第 二 条 第二 二条 材 料 缺 项 可 退 回 补 正 材料 料缺 缺项 项可 可退 退回 回补 补正 补 齐 后 按 原 活 动 编 号 重 新 提 交 补齐 齐后 后按 按原 原活 活动 动编 编号 号重 重新 新提 提交"
+    }
+  ],
+  "tables": [],
+  "relations": [],
+  "warnings": [],
+  "pack": "sutuo",
+  "doc_key": "sutuo_materials",
+  "source_hash": "9054b41193659d27fc95e446b9594373513e3137d2b5b073f3c3fd39cfb2f5b1",
+  "content_hash": "1252bd4c1c1b122b3bef4c18d92b8c5bc2c7b5dcfc38cb5fa0b23d0050464926",
+  "parser_version": "policy-compiler-2026.1",
+  "compiled_at": "2026-12-29T04:38:35Z"
+}

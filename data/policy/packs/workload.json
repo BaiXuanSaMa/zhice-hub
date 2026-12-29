@@ -1,0 +1,19 @@
+{
+  "pack": "workload",
+  "title": "演示制度包 workload",
+  "version": "demo-1",
+  "documents": [
+    {
+      "doc_key": "workload_2024",
+      "source": "data/docs/workload_2024.md",
+      "title": "示例教师指导工作量规则",
+      "doc_no": "DEMO-WORKLOAD_2024",
+      "issuer": "示例高校",
+      "effective_date": "2026-01-01",
+      "role": "policy",
+      "version_label": "demo-1",
+      "notes": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+      "required": true
+    }
+  ]
+}

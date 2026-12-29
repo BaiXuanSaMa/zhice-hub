@@ -1,0 +1,141 @@
+{
+  "generated_at": "2026-12-29T04:38:35Z",
+  "parser_version": "policy-compiler-2026.1",
+  "packs": [
+    {
+      "pack": "dachuang",
+      "title": "演示制度包 dachuang",
+      "version": "demo-1"
+    },
+    {
+      "pack": "handbook",
+      "title": "演示制度包 handbook",
+      "version": "demo-1"
+    },
+    {
+      "pack": "sutuo",
+      "title": "演示制度包 sutuo",
+      "version": "demo-1"
+    },
+    {
+      "pack": "workload",
+      "title": "演示制度包 workload",
+      "version": "demo-1"
+    }
+  ],
+  "playbooks_version": "demo-1",
+  "documents": [
+    {
+      "pack": "dachuang",
+      "doc_key": "dachuang_plan",
+      "source_filename": "dachuang_plan.md",
+      "source_hash": "a7c67875ae0f1db55e9389df2edcc1c554af757e056c241bc3dfac98298996c4",
+      "title": "示例创新项目申报与结题",
+      "doc_no": "DEMO-DACHUANG_PLAN",
+      "role": "policy",
+      "artifact": "dachuang/dachuang_plan.json",
+      "clause_count": 3,
+      "table_count": 0,
+      "content_hash": "e4a675ec3a601fd0c500a1289782afd87bedc69f28fa45bd90b07f12b6640a59",
+      "parser_version": "policy-compiler-2026.1",
+      "warnings": [],
+      "published": false
+    },
+    {
+      "pack": "dachuang",
+      "doc_key": "dachuang_base",
+      "source_filename": "dachuang_base.md",
+      "source_hash": "56a0146c574b584379566b263dd350b51c8ebb16f97eba15b20f15e312cb3a4a",
+      "title": "示例项目实践空间使用规则",
+      "doc_no": "DEMO-DACHUANG_BASE",
+      "role": "policy",
+      "artifact": "dachuang/dachuang_base.json",
+      "clause_count": 3,
+      "table_count": 0,
+      "content_hash": "6257ee7c89ed287ef6a5c852d89d3beed4743efaee777c3a10fccc215677de78",
+      "parser_version": "policy-compiler-2026.1",
+      "warnings": [],
+      "published": false
+    },
+    {
+      "pack": "handbook",
+      "doc_key": "handbook_2026",
+      "source_filename": "handbook_2026.md",
+      "source_hash": "f24e64ee3e133555aec80c71fa89aad25fc66b35b4201820a77f73b5ea8b45e0",
+      "title": "示例课程与学籍问答",
+      "doc_no": "DEMO-HANDBOOK_2026",
+      "role": "policy",
+      "artifact": "handbook/handbook_2026.json",
+      "clause_count": 3,
+      "table_count": 0,
+      "content_hash": "20878889ea7a6e3eceae50ea7aef9a6fee0676c720ce960ae81bc4f2087b9766",
+      "parser_version": "policy-compiler-2026.1",
+      "warnings": [],
+      "published": false
+    },
+    {
+      "pack": "sutuo",
+      "doc_key": "sutuo_2026",
+      "source_filename": "sutuo_2026.md",
+      "source_hash": "63d06fa459cf0027b5144954bf8eb865f536715d4e1f4876f1643b8b96abaa69",
+      "title": "示例高校素拓活动计分规则",
+      "doc_no": "DEMO-SUTUO_2026",
+      "role": "policy",
+      "artifact": "sutuo/sutuo_2026.json",
+      "clause_count": 4,
+      "table_count": 0,
+      "content_hash": "ea3bd485e75ece0c48fb07ca515c41996c31853a163d76f48b4517ba21182ef6",
+      "parser_version": "policy-compiler-2026.1",
+      "warnings": [],
+      "published": false
+    },
+    {
+      "pack": "sutuo",
+      "doc_key": "sutuo_materials",
+      "source_filename": "sutuo_materials.md",
+      "source_hash": "9054b41193659d27fc95e446b9594373513e3137d2b5b073f3c3fd39cfb2f5b1",
+      "title": "示例活动材料核对清单",
+      "doc_no": "DEMO-SUTUO_MATERIALS",
+      "role": "materials",
+      "artifact": "sutuo/sutuo_materials.json",
+      "clause_count": 3,
+      "table_count": 0,
+      "content_hash": "1252bd4c1c1b122b3bef4c18d92b8c5bc2c7b5dcfc38cb5fa0b23d0050464926",
+      "parser_version": "policy-compiler-2026.1",
+      "warnings": [],
+      "published": false
+    },
+    {
+      "pack": "sutuo",
+      "doc_key": "sutuo_diff",
+      "source_filename": "sutuo_diff.md",
+      "source_hash": "78cce7f4f531b81dde0720a7a407b28a9c2a96deac812eaf14236fbf6d81811a",
+      "title": "示例素拓口径版本对照",
+      "doc_no": "DEMO-SUTUO_DIFF",
+      "role": "diff",
+      "artifact": "sutuo/sutuo_diff.json",
+      "clause_count": 3,
+      "table_count": 0,
+      "content_hash": "2441a382592b21a7158e3c6d43bf65742c2fd6aba8b1c1c96e41f7f07308015e",
+      "parser_version": "policy-compiler-2026.1",
+      "warnings": [],
+      "published": false
+    },
+    {
+      "pack": "workload",
+      "doc_key": "workload_2024",
+      "source_filename": "workload_2024.md",
+      "source_hash": "a96d7b7814a62c5591194f79b388ec84f8bf0842e15661218c4298b63b8a3030",
+      "title": "示例教师指导工作量规则",
+      "doc_no": "DEMO-WORKLOAD_2024",
+      "role": "policy",
+      "artifact": "workload/workload_2024.json",
+      "clause_count": 4,
+      "table_count": 0,
+      "content_hash": "7104091f8549de33d733184149b0d7b530f55e1bfa6b0f4643ef31bd06182379",
+      "parser_version": "policy-compiler-2026.1",
+      "warnings": [],
+      "published": false
+    }
+  ]
+}

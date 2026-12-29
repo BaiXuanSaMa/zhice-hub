@@ -1,0 +1,19 @@
+{
+  "pack": "handbook",
+  "title": "演示制度包 handbook",
+  "version": "demo-1",
+  "documents": [
+    {
+      "doc_key": "handbook_2026",
+      "source": "data/docs/handbook_2026.md",
+      "title": "示例课程与学籍问答",
+      "doc_no": "DEMO-HANDBOOK_2026",
+      "issuer": "示例高校",
+      "effective_date": "2026-01-01",
+      "role": "policy",
+      "version_label": "demo-1",
+      "notes": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+      "required": true
+    }
+  ]
+}

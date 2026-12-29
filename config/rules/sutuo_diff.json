@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "old_title": "素拓示例口径一",
+    "new_title": "素拓示例口径二",
+    "old_issued": "2025-01-01",
+    "new_issued": "2026-01-01",
+    "old_source": "合成示例",
+    "new_source": "合成示例",
+    "supersede": "仅版本演示",
+    "transition": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+    "total": {
+      "本科": 3.5,
+      "专插本": 1.75
+    }
+  },
+  "changes": [
+    {
+      "id": "volunteer",
+      "topic": "志愿服务计分",
+      "module": "practice",
+      "who": "演示学生",
+      "old": "每 4 小时记 0.5 分。",
+      "new": "每 4 小时记 0.4 分。",
+      "impact": "演示差异计算。",
+      "keywords": [
+        "志愿",
+        "志愿服务",
+        "时长"
+      ],
+      "ref": "示例 C"
+    },
+    {
+      "id": "duplicate",
+      "topic": "重复申报核对",
+      "module": "general",
+      "who": "演示教师",
+      "old": "按名称核对。",
+      "new": "按活动编号核对。",
+      "impact": "可在审核记录中演示去重。",
+      "keywords": [
+        "重复",
+        "审核"
+      ],
+      "ref": "第三条"
+    }
+  ],
+  "scores": [
+    {
+      "id": "volunteer-four-hours",
+      "scenario": "志愿服务四小时",
+      "params": {
+        "item_id": "practice_volunteer",
+        "hours": 4
+      },
+      "old": 0.5,
+      "basis": {
+        "old": "素拓示例口径一",
+        "new": "素拓示例口径二"
+      }
+    }
+  ]
+}

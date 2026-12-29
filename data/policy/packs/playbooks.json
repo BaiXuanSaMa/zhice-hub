@@ -1,0 +1,125 @@
+{
+  "version": "demo-1",
+  "playbooks": [
+    {
+      "id": "sutuo_activity_apply",
+      "title": "演示活动申报",
+      "audience": "演示教师",
+      "task_keywords": [
+        "活动",
+        "申请",
+        "审批"
+      ],
+      "pack": "sutuo",
+      "steps": [
+        {
+          "title": "核对演示材料",
+          "detail": "登记模拟活动编号、负责人和计划日期。",
+          "materials": [
+            "自制示例材料"
+          ],
+          "clause_refs": [
+            {
+              "pack": "sutuo",
+              "article": "第一条",
+              "limit": 1
+            }
+          ]
+        }
+      ],
+      "risks": [
+        "正式办理前应核实适用规则。"
+      ]
+    },
+    {
+      "id": "sutuo_credit_review",
+      "title": "演示素拓审核",
+      "audience": "演示教师",
+      "task_keywords": [
+        "材料",
+        "审核",
+        "认定"
+      ],
+      "pack": "sutuo",
+      "steps": [
+        {
+          "title": "核对演示材料",
+          "detail": "核对模拟日期、角色和活动编号。",
+          "materials": [
+            "自制示例材料"
+          ],
+          "clause_refs": [
+            {
+              "pack": "sutuo",
+              "article": "第一条",
+              "limit": 1
+            }
+          ]
+        }
+      ],
+      "risks": [
+        "正式办理前应核实适用规则。"
+      ]
+    },
+    {
+      "id": "workload_statistics",
+      "title": "演示工作量统计",
+      "audience": "演示教师",
+      "task_keywords": [
+        "工作量",
+        "指导",
+        "分配"
+      ],
+      "pack": "workload",
+      "steps": [
+        {
+          "title": "核对演示材料",
+          "detail": "选择类别并核对示例指导份额。",
+          "materials": [
+            "自制示例材料"
+          ],
+          "clause_refs": [
+            {
+              "pack": "workload",
+              "article": "第一条",
+              "limit": 1
+            }
+          ]
+        }
+      ],
+      "risks": [
+        "正式办理前应核实适用规则。"
+      ]
+    },
+    {
+      "id": "dachuang_closeout",
+      "title": "演示项目结题",
+      "audience": "演示教师",
+      "task_keywords": [
+        "大创",
+        "结题",
+        "项目"
+      ],
+      "pack": "dachuang",
+      "steps": [
+        {
+          "title": "核对演示材料",
+          "detail": "核对模拟计划、角色分配和成果摘要。",
+          "materials": [
+            "自制示例材料"
+          ],
+          "clause_refs": [
+            {
+              "pack": "dachuang",
+              "article": "第一条",
+              "limit": 1
+            }
+          ]
+        }
+      ],
+      "risks": [
+        "正式办理前应核实适用规则。"
+      ]
+    }
+  ]
+}

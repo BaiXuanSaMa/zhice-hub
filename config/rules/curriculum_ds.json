@@ -1,0 +1,43 @@
+{
+  "major_id": "DEMO-DATA",
+  "major_name": "演示数据技术",
+  "college": "示例学院",
+  "grade_year": 2026,
+  "total_required": 22,
+  "verified": true,
+  "source": "原创合成课程方案",
+  "note": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+  "modules": [
+    {
+      "id": "general_required",
+      "name": "通识模块",
+      "required": 4,
+      "verified": true
+    },
+    {
+      "id": "discipline_base",
+      "name": "专业基础",
+      "required": 8,
+      "verified": true
+    },
+    {
+      "id": "major_required",
+      "name": "项目模块",
+      "required": 6,
+      "verified": true
+    },
+    {
+      "id": "practice",
+      "name": "实践模块",
+      "required": 4,
+      "verified": true
+    }
+  ],
+  "graduation_requirements": [
+    {
+      "id": "credits",
+      "name": "示例课程学分",
+      "source": "原创合成课程方案"
+    }
+  ]
+}

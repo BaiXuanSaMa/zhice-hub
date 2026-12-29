@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "pack": "sutuo",
+    "title": "示例高校素拓活动计分规则",
+    "doc_no": "DEMO-SUTUO_2026",
+    "issuer": "示例高校",
+    "effective_date": "2026-01-01",
+    "source_filename": "sutuo_2026.md",
+    "source_hash": "63d06fa459cf0027b5144954bf8eb865f536715d4e1f4876f1643b8b96abaa69",
+    "parser_version": "policy-compiler-2026.1",
+    "doc_key": "sutuo_2026",
+    "role": "policy",
+    "version_label": "demo-1",
+    "notes": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+    "document_id": null
+  },
+  "clauses": [
+    {
+      "clause_key": "sutuo:DEMO-SUTUO_2026:h1",
+      "article_no": "",
+      "heading_path": "示例高校素拓活动计分规则",
+      "text": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "note",
+      "order_index": 1,
+      "parent_id": null,
+      "tokens": "原 创 合 成 演 示 配 置 原创 创合 合成 成演 演示 示配 配置 仅 用 于 本 地 测 试 仅用 用于 于本 本地 地测 测试 不 代 表 任 何 学 校 不代 代表 表任 任何 何学 学校"
+    },
+    {
+      "clause_key": "sutuo:DEMO-SUTUO_2026:h2",
+      "article_no": "",
+      "heading_path": "示例高校素拓活动计分规则 › 规则说明",
+      "text": "第一条 演示本科学生达到 3.5 分即可显示学分达标，专插本示例线为 1.75 分。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "paragraph",
+      "order_index": 2,
+      "parent_id": null,
+      "tokens": "3 5 1 75 第 一 条 第一 一条 演 示 本 科 学 生 达 到 演示 示本 本科 科学 学生 生达 达到 分 即 可 显 示 学 分 达 标 分即 即可 可显 显示 示学 学分 分达 达标 专 插 本 示 例 线 为 专插 插本 本示 示例 例线 线为 分"
+    },
+    {
+      "clause_key": "sutuo:DEMO-SUTUO_2026:h3",
+      "article_no": "",
+      "heading_path": "示例高校素拓活动计分规则 › 规则说明",
+      "text": "第二条 登记时记录活动编号、日期及角色。同一编号只保留一条最终认定记录。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "paragraph",
+      "order_index": 3,
+      "parent_id": null,
+      "tokens": "第 二 条 第二 二条 登 记 时 记 录 活 动 编 号 登记 记时 时记 记录 录活 活动 动编 编号 日 期 及 角 色 日期 期及 及角 角色 同 一 编 号 只 保 留 一 条 最 终 认 定 记 录 同一 一编 编号 号只 只保 保留 留一 一条 条最 最终 终认 认定 定记 记录"
+    },
+    {
+      "clause_key": "sutuo:DEMO-SUTUO_2026:h4",
+      "article_no": "",
+      "heading_path": "示例高校素拓活动计分规则 › 规则说明",
+      "text": "第三条 志愿服务示例每累计 4 小时计 0.4 分，材料需直接写明时长。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "paragraph",
+      "order_index": 4,
+      "parent_id": null,
+      "tokens": "4 0 4 第 三 条 第三 三条 志 愿 服 务 示 例 每 累 计 志愿 愿服 服务 务示 示例 例每 每累 累计 小 时 计 小时 时计 分 材 料 需 直 接 写 明 时 长 材料 料需 需直 直接 接写 写明 明时 时长"
+    }
+  ],
+  "tables": [],
+  "relations": [],
+  "warnings": [],
+  "pack": "sutuo",
+  "doc_key": "sutuo_2026",
+  "source_hash": "63d06fa459cf0027b5144954bf8eb865f536715d4e1f4876f1643b8b96abaa69",
+  "content_hash": "ea3bd485e75ece0c48fb07ca515c41996c31853a163d76f48b4517ba21182ef6",
+  "parser_version": "policy-compiler-2026.1",
+  "compiled_at": "2026-12-29T04:38:35Z"
+}

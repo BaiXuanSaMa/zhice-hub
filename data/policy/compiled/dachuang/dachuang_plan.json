@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "pack": "dachuang",
+    "title": "示例创新项目申报与结题",
+    "doc_no": "DEMO-DACHUANG_PLAN",
+    "issuer": "示例高校",
+    "effective_date": "2026-01-01",
+    "source_filename": "dachuang_plan.md",
+    "source_hash": "a7c67875ae0f1db55e9389df2edcc1c554af757e056c241bc3dfac98298996c4",
+    "parser_version": "policy-compiler-2026.1",
+    "doc_key": "dachuang_plan",
+    "role": "policy",
+    "version_label": "demo-1",
+    "notes": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+    "document_id": null
+  },
+  "clauses": [
+    {
+      "clause_key": "dachuang:DEMO-DACHUANG_PLAN:h1",
+      "article_no": "",
+      "heading_path": "示例创新项目申报与结题",
+      "text": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "note",
+      "order_index": 1,
+      "parent_id": null,
+      "tokens": "原 创 合 成 演 示 配 置 原创 创合 合成 成演 演示 示配 配置 仅 用 于 本 地 测 试 仅用 用于 于本 本地 地测 测试 不 代 表 任 何 学 校 不代 代表 表任 任何 何学 学校"
+    },
+    {
+      "clause_key": "dachuang:DEMO-DACHUANG_PLAN:h2",
+      "article_no": "",
+      "heading_path": "示例创新项目申报与结题 › 规则说明",
+      "text": "第一条 演示项目提交计划、角色分配和一页成果摘要，使用自拟项目编号。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "paragraph",
+      "order_index": 2,
+      "parent_id": null,
+      "tokens": "第 一 条 第一 一条 演 示 项 目 提 交 计 划 演示 示项 项目 目提 提交 交计 计划 角 色 分 配 和 一 页 成 果 摘 要 角色 色分 分配 配和 和一 一页 页成 成果 果摘 摘要 使 用 自 拟 项 目 编 号 使用 用自 自拟 拟项 项目 目编 编号"
+    },
+    {
+      "clause_key": "dachuang:DEMO-DACHUANG_PLAN:h3",
+      "article_no": "",
+      "heading_path": "示例创新项目申报与结题 › 规则说明",
+      "text": "第二条 结题核对材料后记录通过或补正，保存审核原因。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "paragraph",
+      "order_index": 3,
+      "parent_id": null,
+      "tokens": "第 二 条 第二 二条 结 题 核 对 材 料 后 记 录 通 过 或 补 正 结题 题核 核对 对材 材料 料后 后记 记录 录通 通过 过或 或补 补正 保 存 审 核 原 因 保存 存审 审核 核原 原因"
+    }
+  ],
+  "tables": [],
+  "relations": [],
+  "warnings": [],
+  "pack": "dachuang",
+  "doc_key": "dachuang_plan",
+  "source_hash": "a7c67875ae0f1db55e9389df2edcc1c554af757e056c241bc3dfac98298996c4",
+  "content_hash": "e4a675ec3a601fd0c500a1289782afd87bedc69f28fa45bd90b07f12b6640a59",
+  "parser_version": "policy-compiler-2026.1",
+  "compiled_at": "2026-12-29T04:38:35Z"
+}

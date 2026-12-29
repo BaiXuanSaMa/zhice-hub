@@ -1,0 +1,43 @@
+{
+  "pack": "sutuo",
+  "title": "演示制度包 sutuo",
+  "version": "demo-1",
+  "documents": [
+    {
+      "doc_key": "sutuo_2026",
+      "source": "data/docs/sutuo_2026.md",
+      "title": "示例高校素拓活动计分规则",
+      "doc_no": "DEMO-SUTUO_2026",
+      "issuer": "示例高校",
+      "effective_date": "2026-01-01",
+      "role": "policy",
+      "version_label": "demo-1",
+      "notes": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+      "required": true
+    },
+    {
+      "doc_key": "sutuo_materials",
+      "source": "data/docs/sutuo_materials.md",
+      "title": "示例活动材料核对清单",
+      "doc_no": "DEMO-SUTUO_MATERIALS",
+      "issuer": "示例高校",
+      "effective_date": "2026-01-01",
+      "role": "materials",
+      "version_label": "demo-1",
+      "notes": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+      "required": true
+    },
+    {
+      "doc_key": "sutuo_diff",
+      "source": "data/docs/sutuo_diff.md",
+      "title": "示例素拓口径版本对照",
+      "doc_no": "DEMO-SUTUO_DIFF",
+      "issuer": "示例高校",
+      "effective_date": "2026-01-01",
+      "role": "diff",
+      "version_label": "demo-1",
+      "notes": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+      "required": true
+    }
+  ]
+}

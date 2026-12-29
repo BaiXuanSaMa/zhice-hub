@@ -1,0 +1,327 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   智策中枢 v2.0 设计系统 · 墨蓝 / 青绿 / 琥珀
+   - 语义 token 在 :root / .dark 定义，@theme inline 暴露成 Tailwind 工具类
+   - 字体走系统栈（离线验收不出网：无 Google Fonts 请求）
+   ========================================================================== */
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-bg: var(--token-bg);
+  --color-bg-subtle: var(--token-bg-subtle);
+  --color-surface: var(--token-surface);
+  --color-surface-2: var(--token-surface-2);
+  --color-line: var(--token-line);
+  --color-line-strong: var(--token-line-strong);
+  --color-ink: var(--token-ink);
+  --color-ink-soft: var(--token-ink-soft);
+  --color-muted: var(--token-muted);
+  --color-brand: var(--token-brand);
+  --color-brand-strong: var(--token-brand-strong);
+  --color-teal: var(--token-teal);
+  --color-teal-soft: var(--token-teal-soft);
+  --color-amber: var(--token-amber);
+  --color-amber-soft: var(--token-amber-soft);
+  --color-ok: var(--token-ok);
+  --color-ok-soft: var(--token-ok-soft);
+  --color-danger: var(--token-danger);
+  --color-danger-soft: var(--token-danger-soft);
+  --color-ring: var(--token-ring);
+  --font-sans: var(--font-sans-stack);
+  --font-serif: var(--font-serif-stack);
+  --font-mono: var(--font-mono-stack);
+}
+
+@theme {
+  --radius-card: 0.875rem;
+  --radius-pill: 999px;
+  --shadow-card: 0 1px 2px rgba(16, 42, 60, 0.05), 0 10px 28px -18px rgba(16, 42, 60, 0.35);
+  --shadow-lift: 0 2px 4px rgba(16, 42, 60, 0.06), 0 22px 48px -26px rgba(16, 42, 60, 0.45);
+  --shadow-glow: 0 0 0 1px rgba(15, 124, 109, 0.22), 0 14px 36px -18px rgba(15, 124, 109, 0.5);
+
+  --animate-shimmer: shimmer 1.8s linear infinite;
+  --animate-float: float 9s ease-in-out infinite;
+  --animate-pulse-soft: pulse-soft 2.4s ease-in-out infinite;
+  --animate-caret: caret 1s steps(1) infinite;
+  --animate-fade-in: fade-in 0.18s ease-out both;
+  --animate-zoom-in: zoom-in 0.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-slide-in-left: slide-in-left 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+  @keyframes shimmer {
+    from {
+      background-position: 200% 0;
+    }
+    to {
+      background-position: -200% 0;
+    }
+  }
+  @keyframes float {
+    0%,
+    100% {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+    50% {
+      transform: translate3d(0, -14px, 0) scale(1.02);
+    }
+  }
+  @keyframes pulse-soft {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.45;
+    }
+  }
+  @keyframes caret {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0;
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes zoom-in {
+    from {
+      opacity: 0;
+      transform: translate(-50%, -48%) scale(0.97);
+    }
+    to {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1);
+    }
+  }
+
+  @keyframes slide-in-left {
+    from {
+      opacity: 0;
+      transform: translateX(-14px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+}
+
+/* ------------------------------ 亮 / 暗色 token ------------------------------ */
+:root {
+  color-scheme: light;
+
+  --token-bg: #f4f1e9;
+  --token-bg-subtle: #ebe6d9;
+  --token-surface: #fffdf8;
+  --token-surface-2: #f1ede2;
+  --token-line: #ddd5c4;
+  --token-line-strong: #c6bba4;
+  --token-ink: #0f2a3d;
+  --token-ink-soft: #23455b;
+  --token-muted: #5e7183;
+  --token-brand: #16324a;
+  --token-brand-strong: #0c2233;
+  --token-teal: #0f7c6d;
+  --token-teal-soft: #e2f1ed;
+  --token-amber: #a86212;
+  --token-amber-soft: #fbf0da;
+  --token-ok: #1c7a4f;
+  --token-ok-soft: #e4f3ea;
+  --token-danger: #a3342b;
+  --token-danger-soft: #fbe9e6;
+  --token-ring: #178a78;
+
+  --font-sans-stack: "Inter", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui,
+    -apple-system, "Segoe UI", sans-serif;
+  --font-serif-stack: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "SimSun",
+    "Times New Roman", Georgia, serif;
+  --font-mono-stack: "JetBrains Mono", "SFMono-Regular", ui-monospace, Menlo, Consolas, monospace;
+
+  /* 图表色板（与语义色一致，供 ECharts 主题读取） */
+  --chart-1: #1f5f8b;
+  --chart-2: #0f7c6d;
+  --chart-3: #c98a2b;
+  --chart-4: #7b6bb5;
+  --chart-5: #a3342b;
+  --chart-grid: rgba(15, 42, 61, 0.1);
+  --chart-axis: #5e7183;
+}
+
+.dark {
+  color-scheme: dark;
+
+  --token-bg: #08131f;
+  --token-bg-subtle: #0c1a28;
+  --token-surface: #0f1e2d;
+  --token-surface-2: #15293a;
+  --token-line: #1f3548;
+  --token-line-strong: #2d4a62;
+  --token-ink: #e9f1f7;
+  --token-ink-soft: #c4d5e2;
+  --token-muted: #8aa2b6;
+  --token-brand: #2b6a8b;
+  --token-brand-strong: #36779a;
+  --token-teal: #34b6a2;
+  --token-teal-soft: #0d2f2c;
+  --token-amber: #e0a352;
+  --token-amber-soft: #33260f;
+  --token-ok: #4cbb8c;
+  --token-ok-soft: #0e2d22;
+  --token-danger: #e0776d;
+  --token-danger-soft: #351a1a;
+  --token-ring: #3ec4ae;
+
+  --chart-1: #5aa6cf;
+  --chart-2: #35bfa9;
+  --chart-3: #e2a63f;
+  --chart-4: #a394e0;
+  --chart-5: #e0776d;
+  --chart-grid: rgba(233, 241, 247, 0.12);
+  --chart-axis: #8aa2b6;
+}
+
+/* ------------------------------ 基础层 ------------------------------ */
+@layer base {
+  * {
+    border-color: var(--token-line);
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100%;
+    background-color: var(--token-bg);
+    color: var(--token-ink);
+    font-family: var(--font-sans-stack);
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  #root {
+    min-height: 100dvh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif-stack);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--token-ink);
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--token-teal) 30%, transparent);
+    color: var(--token-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--token-ring);
+    outline-offset: 2px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: color-mix(in oklab, var(--token-line-strong) 70%, transparent);
+    border-radius: 999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: color-mix(in oklab, var(--token-muted) 80%, transparent);
+    background-clip: content-box;
+  }
+}
+
+/* ------------------------------ 自定义工具类 ------------------------------ */
+@utility bg-grid {
+  background-image: radial-gradient(
+    color-mix(in oklab, var(--token-ink) 9%, transparent) 1px,
+    transparent 0
+  );
+  background-size: 22px 22px;
+}
+
+@utility bg-hero {
+  background-image:
+    radial-gradient(
+      120% 110% at 12% 8%,
+      color-mix(in oklab, var(--token-teal) 18%, transparent) 0%,
+      transparent 55%
+    ),
+    radial-gradient(
+      90% 85% at 92% 0%,
+      color-mix(in oklab, var(--token-amber) 16%, transparent) 0%,
+      transparent 52%
+    );
+}
+
+@utility bg-shimmer {
+  background-image: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in oklab, var(--token-surface-2) 88%, transparent),
+    transparent
+  );
+  background-size: 200% 100%;
+}
+
+@utility text-balance {
+  text-wrap: balance;
+}
+
+@utility text-pretty {
+  text-wrap: pretty;
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@utility glass {
+  background: color-mix(in oklab, var(--token-surface) 82%, transparent);
+  backdrop-filter: blur(14px) saturate(1.15);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* 减少动态偏好：Motion 侧用 useReducedMotion，CSS 侧兜底 */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

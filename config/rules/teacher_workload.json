@@ -1,0 +1,997 @@
+{
+  "meta": {
+    "title": "示例高校指导工作量规则",
+    "issuer": "示例高校",
+    "version": "demo-1",
+    "doc_no": "DEMO-WORKLOAD",
+    "source_url": "",
+    "effective_from": "2026-01-01",
+    "table_count": 10,
+    "row_count": 98,
+    "note": "原创合成演示配置，仅用于本地测试，不代表任何学校。"
+  },
+  "tables": {
+    "T1": {
+      "caption": "演示工作量表 1",
+      "clause": "示例第 1 表",
+      "headers": [
+        "竞赛分类",
+        "获奖等级",
+        "奖励分值"
+      ],
+      "levels": [
+        "国家级"
+      ],
+      "rows": [
+        {
+          "level": "国家级",
+          "award": "金奖",
+          "points": 20
+        },
+        {
+          "level": "国家级",
+          "award": "银奖",
+          "points": 19
+        }
+      ]
+    },
+    "T2": {
+      "caption": "演示工作量表 2",
+      "clause": "示例第 2 表",
+      "headers": [
+        "竞赛分类",
+        "获奖等级",
+        "奖励分值"
+      ],
+      "levels": [
+        "国家级"
+      ],
+      "rows": [
+        {
+          "level": "国家级",
+          "award": "特等奖",
+          "points": 23
+        },
+        {
+          "level": "国家级",
+          "award": "一等奖",
+          "points": 22
+        },
+        {
+          "level": "国家级",
+          "award": "二等奖",
+          "points": 21
+        }
+      ]
+    },
+    "T3": {
+      "caption": "演示工作量表 3",
+      "clause": "示例第 3 表",
+      "headers": [
+        "竞赛分类",
+        "获奖等级",
+        "奖励分值"
+      ],
+      "levels": [
+        "国家级",
+        "省级"
+      ],
+      "rows": [
+        {
+          "level": "国家级",
+          "award": "铜奖",
+          "points": 26
+        },
+        {
+          "level": "省级",
+          "award": "金奖",
+          "points": 25
+        },
+        {
+          "level": "省级",
+          "award": "银奖",
+          "points": 24
+        },
+        {
+          "level": "省级",
+          "award": "铜奖",
+          "points": 23
+        }
+      ]
+    },
+    "T4": {
+      "caption": "演示工作量表 4",
+      "clause": "示例第 4 表",
+      "headers": [
+        "竞赛分类",
+        "获奖等级",
+        "奖励分值"
+      ],
+      "levels": [
+        "国家级",
+        "省级"
+      ],
+      "rows": [
+        {
+          "level": "国家级",
+          "award": "三等奖",
+          "points": 29
+        },
+        {
+          "level": "省级",
+          "award": "特等奖",
+          "points": 28
+        },
+        {
+          "level": "省级",
+          "award": "一等奖",
+          "points": 27
+        },
+        {
+          "level": "省级",
+          "award": "二等奖",
+          "points": 26
+        },
+        {
+          "level": "省级",
+          "award": "三等奖",
+          "points": 25
+        }
+      ]
+    },
+    "T5": {
+      "caption": "演示工作量表 5",
+      "clause": "示例第 5 表",
+      "headers": [
+        "竞赛分类",
+        "获奖等级",
+        "奖励分值"
+      ],
+      "levels": [
+        "国家级"
+      ],
+      "rows": [
+        {
+          "level": "国家级",
+          "award": "特等奖（金奖）",
+          "points": 32
+        },
+        {
+          "level": "国家级",
+          "award": "一等奖（银奖）",
+          "points": 31
+        },
+        {
+          "level": "国家级",
+          "award": "二等奖（铜奖）",
+          "points": 30
+        },
+        {
+          "level": "国家级",
+          "award": "三等奖",
+          "points": 29
+        }
+      ]
+    },
+    "T6": {
+      "caption": "演示工作量表 6",
+      "clause": "示例第 6 表",
+      "headers": [
+        "获奖等级",
+        "第一顺位奖",
+        "第二顺位奖",
+        "第三顺位奖",
+        "第四顺位奖",
+        "第五顺位奖",
+        "第六顺位及其他奖"
+      ],
+      "levels": [
+        "国家（际）级",
+        "地理区级",
+        "省级",
+        "厅级"
+      ],
+      "rows": [
+        {
+          "level": "国家（际）级",
+          "award": "第一顺位奖",
+          "points": 35
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第二顺位奖",
+          "points": 34
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第三顺位奖",
+          "points": 33
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第四顺位奖",
+          "points": 32
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第五顺位奖",
+          "points": 31
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第六顺位及其他奖",
+          "points": 30
+        },
+        {
+          "level": "地理区级",
+          "award": "第一顺位奖",
+          "points": 29
+        },
+        {
+          "level": "地理区级",
+          "award": "第二顺位奖",
+          "points": 28
+        },
+        {
+          "level": "地理区级",
+          "award": "第三顺位奖",
+          "points": 27
+        },
+        {
+          "level": "地理区级",
+          "award": "第四顺位奖",
+          "points": 26
+        },
+        {
+          "level": "地理区级",
+          "award": "第五顺位奖",
+          "points": 25
+        },
+        {
+          "level": "省级",
+          "award": "第一顺位奖",
+          "points": 24
+        },
+        {
+          "level": "省级",
+          "award": "第二顺位奖",
+          "points": 23
+        },
+        {
+          "level": "省级",
+          "award": "第三顺位奖",
+          "points": 23
+        },
+        {
+          "level": "省级",
+          "award": "第四顺位奖",
+          "points": 23
+        },
+        {
+          "level": "厅级",
+          "award": "第一顺位奖",
+          "points": 23
+        },
+        {
+          "level": "厅级",
+          "award": "第二顺位奖",
+          "points": 23
+        },
+        {
+          "level": "厅级",
+          "award": "第三顺位奖",
+          "points": 23
+        },
+        {
+          "level": "厅级",
+          "award": "第四顺位奖",
+          "points": 23
+        }
+      ],
+      "award_type": "顺位奖（按获奖等次顺位）"
+    },
+    "T7": {
+      "caption": "演示工作量表 7",
+      "clause": "示例第 7 表",
+      "headers": [
+        "获奖名次",
+        "第1名",
+        "第2名",
+        "第3名",
+        "第4名",
+        "第5名",
+        "第6名",
+        "第7名",
+        "第8名"
+      ],
+      "levels": [
+        "国家（际）级",
+        "地理区级",
+        "省级",
+        "厅级"
+      ],
+      "rows": [
+        {
+          "level": "国家（际）级",
+          "award": "第1名",
+          "points": 38
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第2名",
+          "points": 37
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第3名",
+          "points": 36
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第4名",
+          "points": 35
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第5名",
+          "points": 34
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第6名",
+          "points": 33
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第7名",
+          "points": 32
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第8名",
+          "points": 31
+        },
+        {
+          "level": "地理区级",
+          "award": "第1名",
+          "points": 30
+        },
+        {
+          "level": "地理区级",
+          "award": "第2名",
+          "points": 29
+        },
+        {
+          "level": "地理区级",
+          "award": "第3名",
+          "points": 28
+        },
+        {
+          "level": "地理区级",
+          "award": "第4名",
+          "points": 27
+        },
+        {
+          "level": "地理区级",
+          "award": "第5名",
+          "points": 26
+        },
+        {
+          "level": "地理区级",
+          "award": "第6名",
+          "points": 26
+        },
+        {
+          "level": "地理区级",
+          "award": "第7名",
+          "points": 26
+        },
+        {
+          "level": "地理区级",
+          "award": "第8名",
+          "points": 26
+        },
+        {
+          "level": "省级",
+          "award": "第1名",
+          "points": 26
+        },
+        {
+          "level": "省级",
+          "award": "第2名",
+          "points": 26
+        },
+        {
+          "level": "省级",
+          "award": "第3名",
+          "points": 26
+        },
+        {
+          "level": "省级",
+          "award": "第4名",
+          "points": 26
+        },
+        {
+          "level": "省级",
+          "award": "第5名",
+          "points": 26
+        },
+        {
+          "level": "省级",
+          "award": "第6名",
+          "points": 26
+        },
+        {
+          "level": "省级",
+          "award": "第7名",
+          "points": 26
+        },
+        {
+          "level": "省级",
+          "award": "第8名",
+          "points": 26
+        },
+        {
+          "level": "厅级",
+          "award": "第1名",
+          "points": 26
+        },
+        {
+          "level": "厅级",
+          "award": "第2名",
+          "points": 26
+        },
+        {
+          "level": "厅级",
+          "award": "第3名",
+          "points": 26
+        },
+        {
+          "level": "厅级",
+          "award": "第4名",
+          "points": 26
+        },
+        {
+          "level": "厅级",
+          "award": "第5名",
+          "points": 26
+        },
+        {
+          "level": "厅级",
+          "award": "第6名",
+          "points": 26
+        },
+        {
+          "level": "厅级",
+          "award": "第7名",
+          "points": 26
+        },
+        {
+          "level": "厅级",
+          "award": "第8名",
+          "points": 26
+        }
+      ],
+      "award_type": "名次（体育类、艺术类）"
+    },
+    "T8": {
+      "caption": "演示工作量表 8",
+      "clause": "示例第 8 表",
+      "headers": [
+        "类型",
+        "结题工作量"
+      ],
+      "levels": [
+        "国家级大创计划项目重点领域",
+        "国家级大创计划项目",
+        "攀登计划重点项目",
+        "省级大创重点领域项目",
+        "攀登计划项目",
+        "省级大创计划项目"
+      ],
+      "rows": [
+        {
+          "type": "国家级大创计划项目重点领域",
+          "points": 41
+        },
+        {
+          "type": "国家级大创计划项目",
+          "points": 40
+        },
+        {
+          "type": "攀登计划重点项目",
+          "points": 39
+        },
+        {
+          "type": "省级大创重点领域项目",
+          "points": 38
+        },
+        {
+          "type": "攀登计划项目",
+          "points": 37
+        },
+        {
+          "type": "省级大创计划项目",
+          "points": 36
+        }
+      ],
+      "award_type": "项目类型"
+    },
+    "T9": {
+      "caption": "演示工作量表 9",
+      "clause": "示例第 9 表",
+      "headers": [
+        "获奖等级",
+        "第一顺位奖",
+        "第二顺位奖",
+        "第三顺位奖",
+        "第四顺位奖",
+        "第五顺位奖",
+        "第六顺位及其他奖"
+      ],
+      "levels": [
+        "国家（际）级",
+        "地理区级",
+        "省级",
+        "市厅级",
+        "校级"
+      ],
+      "rows": [
+        {
+          "level": "国家（际）级",
+          "award": "第一顺位奖",
+          "points": 44
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第二顺位奖",
+          "points": 43
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第三顺位奖",
+          "points": 42
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第四顺位奖",
+          "points": 41
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第五顺位奖",
+          "points": 40
+        },
+        {
+          "level": "国家（际）级",
+          "award": "第六顺位及其他奖",
+          "points": 39
+        },
+        {
+          "level": "地理区级",
+          "award": "第一顺位奖",
+          "points": 38
+        },
+        {
+          "level": "地理区级",
+          "award": "第二顺位奖",
+          "points": 37
+        },
+        {
+          "level": "地理区级",
+          "award": "第三顺位奖",
+          "points": 36
+        },
+        {
+          "level": "地理区级",
+          "award": "第四顺位奖",
+          "points": 35
+        },
+        {
+          "level": "地理区级",
+          "award": "第五顺位奖",
+          "points": 34
+        },
+        {
+          "level": "省级",
+          "award": "第一顺位奖",
+          "points": 33
+        },
+        {
+          "level": "省级",
+          "award": "第二顺位奖",
+          "points": 32
+        },
+        {
+          "level": "省级",
+          "award": "第三顺位奖",
+          "points": 32
+        },
+        {
+          "level": "省级",
+          "award": "第四顺位奖",
+          "points": 32
+        },
+        {
+          "level": "市厅级",
+          "award": "第一顺位奖",
+          "points": 32
+        },
+        {
+          "level": "市厅级",
+          "award": "第二顺位奖",
+          "points": 32
+        },
+        {
+          "level": "市厅级",
+          "award": "第三顺位奖",
+          "points": 32
+        },
+        {
+          "level": "市厅级",
+          "award": "第四顺位奖",
+          "points": 32
+        },
+        {
+          "level": "校级",
+          "award": "第一顺位奖",
+          "points": 32
+        },
+        {
+          "level": "校级",
+          "award": "第二顺位奖",
+          "points": 32
+        },
+        {
+          "level": "校级",
+          "award": "第三顺位奖",
+          "points": 32
+        }
+      ],
+      "award_type": "顺位奖（按获奖等次顺位）"
+    },
+    "T10": {
+      "caption": "演示工作量表 10",
+      "clause": "示例第 10 表",
+      "headers": [
+        "类型",
+        "结题工作量"
+      ],
+      "levels": [
+        "校级大创计划项目"
+      ],
+      "rows": [
+        {
+          "type": "校级大创计划项目",
+          "points": 47
+        }
+      ],
+      "award_type": "项目类型"
+    }
+  },
+  "special_rules": {
+    "social_practice_team": {
+      "points": {
+        "国家级重点团队": 24,
+        "省级重点团队": 18,
+        "校级重点团队": 9
+      },
+      "dedupe": true,
+      "clause": "示例实践条目"
+    },
+    "student_org": {
+      "points_per_year": 7,
+      "clause": "示例组织条目"
+    }
+  },
+  "categories": {
+    "high_breakthrough": {
+      "name": "示例重点项目",
+      "clause": "示例工作量规则",
+      "tables": [
+        "T1",
+        "T2"
+      ],
+      "competition_types": [
+        "top_competition"
+      ]
+    },
+    "high_excellent": {
+      "name": "示例进阶项目",
+      "clause": "示例工作量规则",
+      "tables": [
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8"
+      ],
+      "competition_types": [
+        "top_competition",
+        "challenge_cup_special",
+        "high_discipline",
+        "arts_sports",
+        "dachuang",
+        "social_practice",
+        "student_org"
+      ]
+    },
+    "general": {
+      "name": "示例常规项目",
+      "clause": "示例工作量规则",
+      "tables": [
+        "T9",
+        "T10"
+      ],
+      "competition_types": [
+        "general_discipline",
+        "school_dachuang"
+      ]
+    }
+  },
+  "rules": {
+    "first_advisor_min_share": 0.4,
+    "first_advisor_max_projects_per_type": 4,
+    "first_advisor_cap_scope": "year",
+    "first_advisor_cap_keep": "highest",
+    "same_work_same_year_highest_only": true,
+    "same_work_dedupe_scope": "year",
+    "social_practice_team_dedupe": true,
+    "advisors_required": true,
+    "first_advisor_required": true,
+    "share_sum_tolerance": 0.01,
+    "share_order": "descending",
+    "round_decimals": 2,
+    "point_value_cny": 0,
+    "point_value_note": "演示分值不对应金额。",
+    "high_quality_cap_ratio": 0.15,
+    "high_quality_cap_note": "演示用比例。",
+    "no_double_count": "同一作品编号需核对重复项。",
+    "status_rule": "填报结果应附演示凭据。",
+    "cap_applies_to": [
+      "top_competition",
+      "challenge_cup_special",
+      "high_discipline",
+      "arts_sports",
+      "general_discipline"
+    ]
+  },
+  "competition_types": {
+    "top_competition": "三大赛：中国国际大学生创新大赛、“挑战杯”全国大学生课外学术科技作品竞赛（大挑）、“挑战杯”中国大学生创业计划竞赛（小挑）；国赛金/银/特/一/二见 T1/T2，国赛铜及省赛奖项见 T3/T4",
+    "challenge_cup_special": "“挑战杯”专项赛（仅国家级奖项，见 T5）",
+    "high_discipline": "高级别学科专业竞赛（学科专业竞赛、文化艺术竞赛、体育竞赛中按等级分类，见 T6）",
+    "arts_sports": "体育类、艺术类获奖项目（按获奖名次第1~8名计分，见 T7）",
+    "dachuang": "国家级、省级大学生创新创业训练计划项目及“攀登计划”项目（以结题计分，见 T8）",
+    "social_practice": "指导学生社会实践与志愿服务活动（special_type=social_practice_team，见 special_rules）",
+    "student_org": "校级学生组织（社团、艺术团等）指导教师（special_type=student_org，见 special_rules）",
+    "general_discipline": "一般性学科专业竞赛（市厅级、校级等，见 T9）",
+    "school_dachuang": "校级大学生创新创业训练计划项目（以结题计分，见 T10）"
+  },
+  "matching": {
+    "table_by_competition_type": {
+      "top_competition": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "challenge_cup_special": [
+        "T5"
+      ],
+      "high_discipline": [
+        "T6"
+      ],
+      "arts_sports": [
+        "T7"
+      ],
+      "dachuang": [
+        "T8"
+      ],
+      "general_discipline": [
+        "T9"
+      ],
+      "school_dachuang": [
+        "T10"
+      ],
+      "social_practice": [],
+      "student_org": []
+    },
+    "special_type_by_competition_type": {
+      "social_practice": "social_practice_team",
+      "student_org": "student_org"
+    },
+    "subcategory_keywords": {
+      "top_competition": {
+        "innovation": [
+          "中国国际大学生创新大赛",
+          "创新大赛",
+          "小挑",
+          "创业计划竞赛",
+          "创业计划"
+        ],
+        "dachallenge": [
+          "挑战杯大挑",
+          "大挑",
+          "课外学术科技作品"
+        ]
+      },
+      "dachuang": {
+        "攀登计划重点项目": [
+          "攀登计划重点项目",
+          "攀登重点项目"
+        ],
+        "攀登计划项目": [
+          "攀登计划项目",
+          "攀登计划"
+        ],
+        "国家级大创计划项目重点领域": [
+          "国家级重点领域",
+          "重点领域"
+        ],
+        "省级大创重点领域项目": [
+          "省级重点领域",
+          "重点领域"
+        ]
+      }
+    },
+    "level_aliases": {
+      "国家（际）级": [
+        "国家级",
+        "国家(际)级",
+        "国际级",
+        "国赛"
+      ],
+      "地理区级": [
+        "区域级",
+        "地理区域级",
+        "区域赛"
+      ],
+      "省级": [
+        "省部级",
+        "省赛"
+      ],
+      "厅级": [
+        "厅局级",
+        "厅级"
+      ],
+      "市厅级": [
+        "市级",
+        "市赛"
+      ],
+      "校级": [
+        "学校级",
+        "校赛"
+      ]
+    },
+    "award_aliases": {
+      "特等奖（金奖）": [
+        "特等奖",
+        "特等奖(金奖)",
+        "金奖"
+      ],
+      "一等奖（银奖）": [
+        "一等奖(银奖)",
+        "银奖",
+        "一等奖"
+      ],
+      "二等奖（铜奖）": [
+        "二等奖(铜奖)",
+        "铜奖",
+        "二等奖"
+      ],
+      "第一顺位奖": [
+        "第一顺位",
+        "第1顺位奖",
+        "第1顺位"
+      ],
+      "第二顺位奖": [
+        "第二顺位",
+        "第2顺位奖",
+        "第2顺位"
+      ],
+      "第三顺位奖": [
+        "第三顺位",
+        "第3顺位奖",
+        "第3顺位"
+      ],
+      "第四顺位奖": [
+        "第四顺位",
+        "第4顺位奖",
+        "第4顺位"
+      ],
+      "第五顺位奖": [
+        "第五顺位",
+        "第5顺位奖",
+        "第5顺位"
+      ],
+      "第六顺位及其他奖": [
+        "第六顺位",
+        "第6顺位奖",
+        "第6顺位",
+        "其他奖"
+      ],
+      "金奖": [
+        "国赛金奖",
+        "省赛金奖",
+        "全国金奖",
+        "省级金奖"
+      ],
+      "银奖": [
+        "国赛银奖",
+        "省赛银奖"
+      ],
+      "铜奖": [
+        "国赛铜奖",
+        "省赛铜奖"
+      ],
+      "特等奖": [
+        "国赛特等奖",
+        "省赛特等奖"
+      ],
+      "一等奖": [
+        "国赛一等奖",
+        "省赛一等奖"
+      ],
+      "二等奖": [
+        "国赛二等奖",
+        "省赛二等奖"
+      ],
+      "三等奖": [
+        "国赛三等奖",
+        "省赛三等奖"
+      ]
+    },
+    "status_requirements": {
+      "awarded": [
+        "top_competition",
+        "challenge_cup_special",
+        "high_discipline",
+        "arts_sports",
+        "general_discipline",
+        "social_practice",
+        "student_org"
+      ],
+      "finished": [
+        "dachuang",
+        "school_dachuang"
+      ]
+    },
+    "rank_competition_types": [
+      "arts_sports"
+    ],
+    "rank_range": [
+      1,
+      8
+    ]
+  },
+  "level_order": [
+    "国家（际）级",
+    "国家级",
+    "地理区级",
+    "省级",
+    "部级",
+    "厅级",
+    "市厅级",
+    "市级",
+    "校级"
+  ],
+  "award_order": [
+    "特等奖",
+    "特等奖（金奖）",
+    "金奖",
+    "一等奖",
+    "一等奖（银奖）",
+    "银奖",
+    "二等奖",
+    "二等奖（铜奖）",
+    "铜奖",
+    "三等奖",
+    "第一顺位奖",
+    "第二顺位奖",
+    "第三顺位奖",
+    "第四顺位奖",
+    "第五顺位奖",
+    "第六顺位及其他奖"
+  ]
+}

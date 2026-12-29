@@ -1,0 +1,89 @@
+{
+  "note": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+  "students": [
+    {
+      "student_id": "9900000001",
+      "name": "示例学生01",
+      "password": "demo123",
+      "college": "示例学院",
+      "major": "演示数据技术",
+      "grade": 2024,
+      "edu_type": "本科",
+      "completed_semesters": 2,
+      "failed_course_code": "DEMO201",
+      "thesis_passed": false,
+      "sutuo": [
+        {
+          "item_id": "practice_volunteer",
+          "params": {
+            "hours": 4
+          },
+          "term": "2026-2027-1"
+        },
+        {
+          "item_id": "arts_reading",
+          "params": {
+            "option": "评定合格"
+          },
+          "term": "2026-2027-1"
+        }
+      ]
+    },
+    {
+      "student_id": "9900000002",
+      "name": "示例学生02",
+      "password": "demo123",
+      "college": "示例学院",
+      "major": "演示数据技术",
+      "grade": 2025,
+      "edu_type": "本科",
+      "completed_semesters": 3,
+      "failed_course_code": "",
+      "thesis_passed": false,
+      "sutuo": [
+        {
+          "item_id": "practice_volunteer",
+          "params": {
+            "hours": 8
+          },
+          "term": "2026-2027-1"
+        },
+        {
+          "item_id": "arts_reading",
+          "params": {
+            "option": "评定合格"
+          },
+          "term": "2026-2027-1"
+        }
+      ]
+    },
+    {
+      "student_id": "9900000003",
+      "name": "示例学生03",
+      "password": "demo123",
+      "college": "示例学院",
+      "major": "演示数据技术",
+      "grade": 2023,
+      "edu_type": "本科",
+      "completed_semesters": 4,
+      "failed_course_code": "",
+      "thesis_passed": true,
+      "sutuo": [
+        {
+          "item_id": "practice_volunteer",
+          "params": {
+            "hours": 12
+          },
+          "term": "2026-2027-1"
+        },
+        {
+          "item_id": "arts_reading",
+          "params": {
+            "option": "评定合格"
+          },
+          "term": "2026-2027-1"
+        }
+      ]
+    }
+  ]
+}

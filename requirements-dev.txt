@@ -1,0 +1,6 @@
+# 开发/评测附加依赖（CI 用）
+-r requirements.txt
+pytest==9.1.1
+# FastAPI TestClient / 异步 HTTP 测试（C2 API 测试用）
+httpx==0.28.1
+pytest-asyncio==1.5.0

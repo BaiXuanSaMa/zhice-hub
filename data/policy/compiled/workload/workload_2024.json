@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "pack": "workload",
+    "title": "示例教师指导工作量规则",
+    "doc_no": "DEMO-WORKLOAD_2024",
+    "issuer": "示例高校",
+    "effective_date": "2026-01-01",
+    "source_filename": "workload_2024.md",
+    "source_hash": "a96d7b7814a62c5591194f79b388ec84f8bf0842e15661218c4298b63b8a3030",
+    "parser_version": "policy-compiler-2026.1",
+    "doc_key": "workload_2024",
+    "role": "policy",
+    "version_label": "demo-1",
+    "notes": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+    "document_id": null
+  },
+  "clauses": [
+    {
+      "clause_key": "workload:DEMO-WORKLOAD_2024:h1",
+      "article_no": "",
+      "heading_path": "示例教师指导工作量规则",
+      "text": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "note",
+      "order_index": 1,
+      "parent_id": null,
+      "tokens": "原 创 合 成 演 示 配 置 原创 创合 合成 成演 演示 示配 配置 仅 用 于 本 地 测 试 仅用 用于 于本 本地 地测 测试 不 代 表 任 何 学 校 不代 代表 表任 任何 何学 学校"
+    },
+    {
+      "clause_key": "workload:DEMO-WORKLOAD_2024:h2",
+      "article_no": "",
+      "heading_path": "示例教师指导工作量规则 › 规则说明",
+      "text": "第一条 工作量按项目类别选择示例分值，第一指导人演示份额至少为 40%。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "paragraph",
+      "order_index": 2,
+      "parent_id": null,
+      "tokens": "40 第 一 条 第一 一条 工 作 量 按 项 目 类 别 选 择 示 例 分 值 工作 作量 量按 按项 项目 目类 类别 别选 选择 择示 示例 例分 分值 第 一 指 导 人 演 示 份 额 至 少 为 第一 一指 指导 导人 人演 演示 示份 份额 额至 至少 少为"
+    },
+    {
+      "clause_key": "workload:DEMO-WORKLOAD_2024:h3",
+      "article_no": "",
+      "heading_path": "示例教师指导工作量规则 › 规则说明",
+      "text": "第二条 同一作品编号在同一年度只保留一个有效计分结果。演示上限为同类 4 项。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "paragraph",
+      "order_index": 3,
+      "parent_id": null,
+      "tokens": "4 第 二 条 第二 二条 同 一 作 品 编 号 在 同 一 年 度 只 保 留 一 个 有 效 计 分 结 果 同一 一作 作品 品编 编号 号在 在同 同一 一年 年度 度只 只保 保留 留一 一个 个有 有效 效计 计分 分结 结果 演 示 上 限 为 同 类 演示 示上 上限 限为 为同 同类 项"
+    },
+    {
+      "clause_key": "workload:DEMO-WORKLOAD_2024:h4",
+      "article_no": "",
+      "heading_path": "示例教师指导工作量规则 › 规则说明",
+      "text": "第三条 演示分值只用于界面测试，未定义金额兑换。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "paragraph",
+      "order_index": 4,
+      "parent_id": null,
+      "tokens": "第 三 条 第三 三条 演 示 分 值 只 用 于 界 面 测 试 演示 示分 分值 值只 只用 用于 于界 界面 面测 测试 未 定 义 金 额 兑 换 未定 定义 义金 金额 额兑 兑换"
+    }
+  ],
+  "tables": [],
+  "relations": [],
+  "warnings": [],
+  "pack": "workload",
+  "doc_key": "workload_2024",
+  "source_hash": "a96d7b7814a62c5591194f79b388ec84f8bf0842e15661218c4298b63b8a3030",
+  "content_hash": "7104091f8549de33d733184149b0d7b530f55e1bfa6b0f4643ef31bd06182379",
+  "parser_version": "policy-compiler-2026.1",
+  "compiled_at": "2026-12-29T04:38:35Z"
+}

@@ -1,0 +1,45 @@
+# 校园事务智能体 —— 运行依赖（版本锁定，2026-11）
+# 安装：pip install -r requirements.txt
+# 说明：不含 ChromaDB / FAISS，检索使用内置 BM25 + 可选向量接口（零额外部署）。
+# 升级依赖时请同时跑 pytest + scripts/eval_agent.py，确认条目识别与引用没有回退。
+
+# 智能体编排
+langgraph==1.2.16
+langchain-core==1.6.12
+langchain-openai==1.7.2
+openai==3.35.1
+pydantic==2.14.1
+
+# 配置与网络
+python-dotenv==1.2.4
+requests==2.34.2
+beautifulsoup4==4.15.0
+lxml==6.1.3
+
+# 文档解析
+pdfplumber==0.11.10
+python-docx==1.2.0
+openpyxl==3.1.5
+
+# 模拟教务服务 / 验证码
+fastapi==0.156.8
+uvicorn==0.54.0
+pillow==12.3.0
+
+# v2.0 后端（Postgres/pgvector + Redis + 认证；E1 部署骨架锁定，2026-11）
+# 说明：这些是 v2 API/迁移/会话/上传/指标所需依赖；C1/C2 落地时如需调整，
+#       在同 minor 内升级并同步本文件（deploy/requirements.api.txt 只做组合入口，无需改版本）。
+sqlalchemy==2.1.9
+alembic==1.20.1
+psycopg[binary]==3.3.9
+redis==8.2.0
+pyjwt==2.15.1
+python-multipart==0.0.32
+prometheus-client==0.26.0
+pgvector==0.5.1
+argon2-cffi==25.1.0
+numpy==2.5.4
+greenlet==3.5.6
+
+# 测试
+pytest==9.1.1

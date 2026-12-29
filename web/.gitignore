@@ -1,0 +1,14 @@
+# 依赖与构建产物（web 局部忽略；根 .gitignore 由 Lead 维护）
+node_modules/
+dist/
+# mock 产物专用目录（vite mode=test）：只用于离线演示，绝不参与部署
+dist-mock/
+coverage/
+.vite/
+.tmp-esbuild/
+*.tsbuildinfo
+
+# 本地环境覆盖
+.env.local
+.env.*.local
+*.local

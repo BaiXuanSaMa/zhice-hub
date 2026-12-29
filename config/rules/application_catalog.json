@@ -1,0 +1,372 @@
+[
+  {
+    "number": 1,
+    "module": "academic",
+    "table": "示例 A·表 1",
+    "title": "中国国际大学生创新大赛、“挑战杯”大挑/小挑、全国大学生职业规划大赛",
+    "rules": [
+      "academic_top_competition"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 2,
+    "module": "academic",
+    "table": "示例 A·表 2",
+    "title": "上述大赛官方报名系统成功报名（未获奖也可计分）",
+    "rules": [
+      "academic_top_registration"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 3,
+    "module": "academic",
+    "table": "示例 A·表 3",
+    "title": "高质量学科专业竞赛（全国普通高校大学生竞赛目录内、省教育厅学科竞赛赛项）",
+    "rules": [
+      "academic_discipline_high"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 4,
+    "module": "academic",
+    "table": "示例 A·表 4",
+    "title": "一般性学科竞赛及其他学科类竞赛（含院赛）",
+    "rules": [
+      "academic_discipline_general"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 5,
+    "module": "academic",
+    "table": "示例 A·表 5",
+    "title": "参加科技类展示会（含科技成果交流转化）",
+    "rules": [
+      "academic_expo"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 6,
+    "module": "academic",
+    "table": "示例 A·表 6",
+    "title": "出版著作（参著，第一作者分值）",
+    "rules": [
+      "academic_book_author"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 7,
+    "module": "academic",
+    "table": "示例 A·表 7",
+    "title": "出版著作（参编，第一作者分值）",
+    "rules": [
+      "academic_book_editor"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 8,
+    "module": "academic",
+    "table": "示例 A·表 8",
+    "title": "发表论文（SCI/CSSCI 收录）",
+    "rules": [
+      "academic_paper_sci"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 9,
+    "module": "academic",
+    "table": "示例 A·表 9",
+    "title": "发表论文（核心刊物：北大核心、ISTP、EI）",
+    "rules": [
+      "academic_paper_core"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 10,
+    "module": "academic",
+    "table": "示例 A·表 10",
+    "title": "发表论文（一般刊物：其他全国性或地方性刊物）",
+    "rules": [
+      "academic_paper_general"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 11,
+    "module": "academic",
+    "table": "示例 A·表 11",
+    "title": "发表论文（校级以上含校级内部刊物）",
+    "rules": [
+      "academic_paper_internal"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 12,
+    "module": "academic",
+    "table": "示例 A·表 12",
+    "title": "论文被学术会议采用",
+    "rules": [
+      "academic_paper_conference"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 13,
+    "module": "academic",
+    "table": "示例 A·表 13",
+    "title": "大创计划项目、科研项目结项",
+    "rules": [
+      "academic_project_finish"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 14,
+    "module": "academic",
+    "table": "示例 A·表 14",
+    "title": "参与教师科研、教研立项工作",
+    "rules": [
+      "academic_research_participation"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 15,
+    "module": "academic",
+    "table": "示例 A·表 15",
+    "title": "担任学术报告主讲人",
+    "rules": [
+      "academic_lecture_speaker"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 16,
+    "module": "academic",
+    "table": "示例 A·表 16",
+    "title": "参加学术报告学习（每次）",
+    "rules": [
+      "academic_lecture_attendee"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 17,
+    "module": "academic",
+    "table": "示例 A·表 17",
+    "title": "知识产权成果（专利权人为本校）",
+    "rules": [
+      "academic_ip"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 18,
+    "module": "academic",
+    "table": "示例 A·表 18",
+    "title": "外语类资格证书",
+    "rules": [
+      "academic_cert_language"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 19,
+    "module": "academic",
+    "table": "示例 A·表 19",
+    "title": "计算机类资格证书",
+    "rules": [
+      "academic_cert_computer"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 20,
+    "module": "academic",
+    "table": "示例 A·表 20",
+    "title": "国家职业资格、技能培训及其他证书",
+    "rules": [
+      "academic_cert_vocation"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 21,
+    "module": "arts",
+    "table": "示例 B·表 21",
+    "title": "文化艺术竞赛（展演）、体育竞赛（按名次）",
+    "rules": [
+      "arts_competition"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 22,
+    "module": "arts",
+    "table": "示例 B·表 22",
+    "title": "其他文化艺术、体育类竞赛",
+    "rules": [
+      "arts_other_competition"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 23,
+    "module": "arts",
+    "table": "示例 B·表 23",
+    "title": "大学生艺术团、学生社团活动（每年考核一次，干部以学生干部分值计）",
+    "rules": [
+      "arts_troupe"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 24,
+    "module": "arts",
+    "table": "示例 B·表 24",
+    "title": "发表文字作品",
+    "rules": [
+      "arts_text_work"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 25,
+    "module": "arts",
+    "table": "示例 B·表 25",
+    "title": "发表视觉作品（视频类）",
+    "rules": [
+      "arts_visual_video"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 26,
+    "module": "arts",
+    "table": "示例 B·表 26",
+    "title": "发表视觉作品（照片类）",
+    "rules": [
+      "arts_visual_photo"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 27,
+    "module": "arts",
+    "table": "示例 B·表 27",
+    "title": "读书体会或读书笔记",
+    "rules": [
+      "arts_reading"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 28,
+    "module": "arts",
+    "table": "示例 B·表 28",
+    "title": "学生体质健康奖",
+    "rules": [
+      "arts_fitness"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 29,
+    "module": "practice",
+    "table": "示例 C·表 29",
+    "title": "社会实践活动（先进个人／团队成员）",
+    "rules": [
+      "practice_social_practice"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 30,
+    "module": "practice",
+    "table": "示例 C·表 30",
+    "title": "参军入伍退伍复学",
+    "rules": [
+      "practice_veteran"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 31,
+    "module": "practice",
+    "table": "示例 C·表 31",
+    "title": "志愿服务活动（获表彰）",
+    "rules": [
+      "practice_volunteer_award"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 32,
+    "module": "practice",
+    "table": "示例 C·表 32",
+    "title": "注册志愿者服务活动（每 3 小时 0.2 学分）",
+    "rules": [
+      "practice_volunteer"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 33,
+    "module": "practice",
+    "table": "示例 C·表 33",
+    "title": "其他非注册志愿服务活动（参加者）",
+    "rules": [
+      "practice_volunteer_nonreg"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 34,
+    "module": "practice",
+    "table": "示例 C·表 34",
+    "title": "参加无偿献血活动",
+    "rules": [
+      "practice_blood"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 35,
+    "module": "practice",
+    "table": "示例 C·表 35",
+    "title": "参加校、院组织的集体主题活动（每次）",
+    "rules": [
+      "practice_theme_activity"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 36,
+    "module": "practice",
+    "table": "示例 C·表 36",
+    "title": "担任学生干部",
+    "rules": [
+      "practice_cadre"
+    ],
+    "pdf_pages": null
+  },
+  {
+    "number": 37,
+    "module": "practice",
+    "table": "示例 C·表 37",
+    "title": "参与创业实践类活动",
+    "rules": [
+      "practice_business"
+    ],
+    "pdf_pages": null
+  }
+]

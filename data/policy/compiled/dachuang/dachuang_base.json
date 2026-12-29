@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "pack": "dachuang",
+    "title": "示例项目实践空间使用规则",
+    "doc_no": "DEMO-DACHUANG_BASE",
+    "issuer": "示例高校",
+    "effective_date": "2026-01-01",
+    "source_filename": "dachuang_base.md",
+    "source_hash": "56a0146c574b584379566b263dd350b51c8ebb16f97eba15b20f15e312cb3a4a",
+    "parser_version": "policy-compiler-2026.1",
+    "doc_key": "dachuang_base",
+    "role": "policy",
+    "version_label": "demo-1",
+    "notes": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+    "document_id": null
+  },
+  "clauses": [
+    {
+      "clause_key": "dachuang:DEMO-DACHUANG_BASE:h1",
+      "article_no": "",
+      "heading_path": "示例项目实践空间使用规则",
+      "text": "原创合成演示配置，仅用于本地测试，不代表任何学校。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "note",
+      "order_index": 1,
+      "parent_id": null,
+      "tokens": "原 创 合 成 演 示 配 置 原创 创合 合成 成演 演示 示配 配置 仅 用 于 本 地 测 试 仅用 用于 于本 本地 地测 测试 不 代 表 任 何 学 校 不代 代表 表任 任何 何学 学校"
+    },
+    {
+      "clause_key": "dachuang:DEMO-DACHUANG_BASE:h2",
+      "article_no": "",
+      "heading_path": "示例项目实践空间使用规则 › 规则说明",
+      "text": "第一条 实践空间预约填写时段、虚构团队代号和拟使用的资源。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "paragraph",
+      "order_index": 2,
+      "parent_id": null,
+      "tokens": "第 一 条 第一 一条 实 践 空 间 预 约 填 写 时 段 实践 践空 空间 间预 预约 约填 填写 写时 时段 虚 构 团 队 代 号 和 拟 使 用 的 资 源 虚构 构团 团队 队代 代号 号和 和拟 拟使 使用 用的 的资 资源"
+    },
+    {
+      "clause_key": "dachuang:DEMO-DACHUANG_BASE:h3",
+      "article_no": "",
+      "heading_path": "示例项目实践空间使用规则 › 规则说明",
+      "text": "第二条 活动结束登记演示使用记录并清理样品。",
+      "page_from": null,
+      "page_to": null,
+      "clause_type": "paragraph",
+      "order_index": 3,
+      "parent_id": null,
+      "tokens": "第 二 条 第二 二条 活 动 结 束 登 记 演 示 使 用 记 录 并 清 理 样 品 活动 动结 结束 束登 登记 记演 演示 示使 使用 用记 记录 录并 并清 清理 理样 样品"
+    }
+  ],
+  "tables": [],
+  "relations": [],
+  "warnings": [],
+  "pack": "dachuang",
+  "doc_key": "dachuang_base",
+  "source_hash": "56a0146c574b584379566b263dd350b51c8ebb16f97eba15b20f15e312cb3a4a",
+  "content_hash": "6257ee7c89ed287ef6a5c852d89d3beed4743efaee777c3a10fccc215677de78",
+  "parser_version": "policy-compiler-2026.1",
+  "compiled_at": "2026-12-29T04:38:35Z"
+}
